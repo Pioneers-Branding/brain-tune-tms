@@ -212,6 +212,19 @@ p {
 <div class="content-area" id="primary">
 <main class="site-main" id="main">
 <div><div class="gb-looper-9817aa94">
+<div class="gb-loop-item gb-loop-item-35fcb75c post-498 post type-post status-publish format-standard has-post-thumbnail hentry category-tms resize-featured-image is-loop-template-item">
+<h2 class="gb-text gb-text-ed5c40c8"><a href="/can-depression-cause-weight-loss-understanding-the-connection" style="color: inherit; text-decoration: none;">Can Depression Cause Weight Loss? Understanding the Connection</a></h2>
+<p class="gb-text gb-text-dc1f9606">November 12, 2026</p>
+<div class="gb-element-c6384bbc">
+<div>
+<img alt="Contemplative person at a dining table illustrating the connection between depression and weight loss" class="gb-media-1789bf02" decoding="async" fetchpriority="high" height="768" sizes="(max-width: 768px) 100vw, 768px" src="/wp-content/uploads/2026/11/can-depression-cause-weight-loss-understanding-the-connection.jpg" width="1376"/>
+</div>
+<div class="gb-element-1a1aed1b">
+<div class="gb-text">Discover how clinical depression leads to unintentional weight loss, hypothalamic appetite suppression, food anhedonia, and how non-invasive TMS restores brain vitality....</div>
+<a class="gb-text gb-text-77db8450" href="/can-depression-cause-weight-loss-understanding-the-connection">Read more</a>
+</div>
+</div>
+</div>
 <div class="gb-loop-item gb-loop-item-35fcb75c post-497 post type-post status-publish format-standard has-post-thumbnail hentry category-tms resize-featured-image is-loop-template-item">
 <h2 class="gb-text gb-text-ed5c40c8"><a href="/what-is-exomind-used-for" style="color: inherit; text-decoration: none;">What Is Exomind Used For?</a></h2>
 <p class="gb-text gb-text-dc1f9606">October 13, 2026</p>
